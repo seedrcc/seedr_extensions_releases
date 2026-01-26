@@ -9,12 +9,12 @@
     "imageUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/images/seedr-logo.png",
     "versions": [
       {
-        "version": "1.0.6.48",
-        "changelog": "Build v1.0.6.48\n- Minor updates and fixes",
+        "version": "1.0.6.46",
+        "changelog": "Build v1.0.6.46\n- Minor updates and fixes",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/plugins/Seedr-Jellyfin-Plugin-v1.0.6.48.zip",
-        "checksum": "d8f59a623c185732b6696051d465dcae",
-        "timestamp": "2026-01-26T18:29:21Z"
+        "sourceUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/plugins/Seedr-Jellyfin-Plugin-v1.0.6.46.zip",
+        "checksum": "cb68ae1efa69e72cd8bf162357e3ca9e",
+        "timestamp": "2026-01-26T18:34:06Z"
       },
       {
         "version": "1.0.6.45",
