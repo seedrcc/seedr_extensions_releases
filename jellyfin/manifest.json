@@ -2,12 +2,20 @@
   {
     "guid": "a8f12c45-3d67-4e89-b123-456789abcdef",
     "name": "Seedr",
-    "description": "Stream your Seedr cloud storage files directly in Jellyfin. Seamlessly browse and play videos, music from your Seedr account without downloading. Features include automatic library sync, OAuth authentication with QR code support, and optimized HLS streaming for fast playback.",
+    "description": "Play your Seedr cloud storage in Jellyfin without downloading. Your Seedr videos and music appear in your Jellyfin libraries and stay in sync automatically. Videos play Seedr's converted stream, with the original file as a fallback. Sign in by scanning a QR code or entering a code on seedr.cc.",
     "overview": "Stream media from Seedr cloud storage",
     "owner": "seedr",
     "category": "Entertainment",
     "imageUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/images/seedr-logo.png",
     "versions": [
+      {
+        "version": "1.0.6.58",
+        "changelog": "Seedr for Jellyfin",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/plugins/Seedr-Jellyfin-Plugin-v1.0.6.58.zip",
+        "checksum": "29e20e4123715cbe0230f575c160438d",
+        "timestamp": "2026-12-15T14:21:36Z"
+      },
       {
         "version": "1.0.6.46",
         "changelog": "Build v1.0.6.46\n- Minor updates and fixes",
@@ -15,14 +23,6 @@
         "sourceUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/plugins/Seedr-Jellyfin-Plugin-v1.0.6.46.zip",
         "checksum": "cb68ae1efa69e72cd8bf162357e3ca9e",
         "timestamp": "2026-01-26T18:34:06Z"
-      },
-      {
-        "version": "1.0.6.45",
-        "changelog": "Build v1.0.6.45\n- Minor updates and fixes",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/plugins/Seedr-Jellyfin-Plugin-v1.0.6.45.zip",
-        "checksum": "b5e245ed08474163ac2859a7b6ee9a6e",
-        "timestamp": "2026-01-07T17:45:22Z"
       }
     ]
   }
