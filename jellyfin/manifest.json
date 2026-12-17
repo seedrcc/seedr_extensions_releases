@@ -13,8 +13,8 @@
         "changelog": "Seedr for Jellyfin",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/seedrcc/seedr_extensions_releases/main/jellyfin/plugins/Seedr-Jellyfin-Plugin-v1.0.6.61.zip",
-        "checksum": "38d6435a13a1d2ec48794bd72f232a21",
-        "timestamp": "2026-12-17T06:44:51Z"
+        "checksum": "5379b66633824251d4718a8c57ce22e8",
+        "timestamp": "2026-12-17T13:46:52Z"
       }
     ]
   }
